@@ -1,0 +1,4 @@
+filename,type,bpm,key,majmin,arousal,valence
+calm_beat.wav,beat,80,0,maj,3.5,4.0
+bright_beat.wav,beat,120,7,maj,6.5,8.0
+intense_beat.wav,beat,150,9,min,8.0,4.0

@@ -1,0 +1,19 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private or licensed audio and DAW projects
+*.als
+*.logicx/
+*.wav
+*.aif
+*.aiff
+*.mp3
+*.mp4
+
+# Google Drive shortcuts/metadata
+*.gsheet
+*.gslides
