@@ -6,6 +6,10 @@ An interactive music prototype that analyses facial expressions from a webcam an
 
 > Facial-expression recognition estimates visible expressions, not a person's actual feelings. Treat the results as an artistic interaction, never as a diagnostic or decision-making tool.
 
+## Demo video
+
+[Watch the demo video](assets/emotion-music-demo.mp4)
+
 ## What it does
 
 1. Captures webcam frames and estimates expression scores with [FER](https://github.com/JustinShenk/fer).
@@ -62,7 +66,7 @@ docs/                 Ableton configuration guide
 
 ## Audio and data policy
 
-This repository intentionally contains no audio, Ableton set, Logic project, original analysis catalogues or demo videos. You must provide only content you are authorised to redistribute. The example catalogues are synthetic placeholders.
+This repository intentionally contains no Ableton set, Logic project, original analysis catalogues, or reusable audio clips. The included demo video is for viewing the project in action; you must provide only content you are authorised to redistribute. The example catalogues are synthetic placeholders.
 
 ## License
 
